@@ -7,6 +7,12 @@ raised rim with a white Extend logo in the center. The logo uses the complete
 supplied outline; the flat-bottom trim from the standalone desk logo is not
 applied to this coaster.
 
+## Finished print
+
+![Finished black coaster with raised white Extend logo](images/finished-print.jpg)
+
+This photo shows the completed two-color print on a desk.
+
 ## Quick start
 
 Open [`extend-logo-coaster-black-white-x2d.3mf`](print-files/extend-logo-coaster-black-white-x2d.3mf)
@@ -59,5 +65,6 @@ parts are mapped correctly in the project.
 - [`source/extend-logo-reference.png`](source/extend-logo-reference.png) — supplied logo reference used for the complete outline.
 - [`source/model.json`](source/model.json) — dimensions, construction, and profile metadata.
 - [`images/model-preview.png`](images/model-preview.png) — color preview.
+- [`images/finished-print.jpg`](images/finished-print.jpg) — finished-print photo.
 
 The Extend name and logo are trademarks of Extend; see [`TRADEMARKS.md`](../../TRADEMARKS.md).

@@ -1,0 +1,25 @@
+{
+  "name": "Extend logo",
+  "dimensions_mm": {
+    "width": 90.0,
+    "height": 64.6789,
+    "depth": 15.0
+  },
+  "geometry": {
+    "connected_components": 1,
+    "watertight": true,
+    "triangle_count": 8472,
+    "base_contact_width_mm": 10.7339,
+    "base_contact_depth_mm": 15.0
+  },
+  "print_profile": {
+    "printer": "Bambu Lab X2D 0.4 nozzle",
+    "filament": "Bambu PLA Basic",
+    "layer_height_mm": 0.24,
+    "wall_loops": 2,
+    "sparse_infill_density": "10%",
+    "sparse_infill_pattern": "grid",
+    "supports": false,
+    "brim": "auto_brim"
+  }
+}

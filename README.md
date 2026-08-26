@@ -5,6 +5,7 @@ A collection of 3D designs and printable projects from Extend.
 ## Designs
 
 - [Extend logo](designs/extend-logo/) — a hand-sized, desk-ready logo that prints flat and stands on its finished edge.
+- [Extend logo coaster](designs/extend-logo-coaster/) — a 90 mm black coaster with a raised rim and a raised white Extend logo.
 
 ## Repository layout
 

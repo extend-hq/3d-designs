@@ -1,0 +1,35 @@
+{
+  "name": "Extend logo coaster",
+  "dimensions_mm": {
+    "diameter": 90.0,
+    "floor_height": 4.0,
+    "rim_height": 1.5,
+    "total_height": 5.5,
+    "logo_width": 56.0,
+    "logo_raise_above_floor": 0.8,
+    "logo_overlap_into_floor": 0.1
+  },
+  "geometry": {
+    "logo_outline": "complete supplied outline; no flat-bottom trim",
+    "base_triangles": 1280,
+    "logo_triangles": 9212,
+    "connected_print": true,
+    "supports": false
+  },
+  "print_profile": {
+    "printer": "Bambu Lab X2D 0.4 nozzle",
+    "filaments": [
+      {"slot": 1, "color": "black", "part": "coaster body and rim"},
+      {"slot": 2, "color": "white", "part": "Extend logo"}
+    ],
+    "layer_height_mm": 0.20,
+    "wall_loops": 4,
+    "sparse_infill_density": "7%",
+    "sparse_infill_pattern": "crosshatch",
+    "top_shell_layers": 6,
+    "bottom_shell_layers": 6,
+    "brim": "auto_brim",
+    "prime_tower": true
+  },
+  "source": "extend-logo-reference.png"
+}
